@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resale Studio — Support & Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --ink: #1d1d1f;
+      --secondary: #6e6e73;
+      --accent: #24262e;
+      --border: rgba(0, 0, 0, 0.08);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Text", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .logo {
+      width: 44px; height: 44px; border-radius: 11px;
+      background: linear-gradient(135deg, #21232b, #343844);
+      color: #fff; display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 18px; letter-spacing: -0.5px;
+    }
+    .brand h1 { font-size: 20px; font-weight: 700; }
+    .brand p { font-size: 13px; color: var(--secondary); }
+    .lang-switch {
+      display: flex; gap: 6px; background: rgba(0,0,0,0.05);
+      padding: 4px; border-radius: 999px;
+    }
+    .lang-btn {
+      border: none; background: transparent; padding: 5px 12px;
+      border-radius: 999px; font-size: 13px; font-weight: 600;
+      color: var(--secondary); cursor: pointer;
+    }
+    .lang-btn.active { background: var(--card); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+    .card {
+      background: var(--card); border-radius: 18px; padding: 24px;
+      border: 1px solid var(--border); margin-bottom: 18px;
+    }
+    h2 { font-size: 18px; margin-bottom: 12px; }
+    h3 { font-size: 15px; margin: 16px 0 6px; }
+    p, li { font-size: 14.5px; color: #333336; }
+    ul { padding-left: 20px; margin-top: 6px; }
+    li { margin-bottom: 6px; }
+    .badge {
+      display: inline-block; font-size: 12px; font-weight: 600;
+      background: rgba(36, 38, 46, 0.07); color: var(--accent);
+      padding: 4px 10px; border-radius: 999px; margin-bottom: 12px;
+    }
+    .contact-box {
+      margin-top: 14px; padding: 14px 16px; border-radius: 12px;
+      background: var(--bg); font-size: 14px;
+    }
+    .contact-box a { color: var(--ink); font-weight: 600; }
+    footer { text-align: center; font-size: 12.5px; color: var(--secondary); margin-top: 28px; }
+    [data-lang] { display: none; }
+    [data-lang].active { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">RS</div>
+        <div>
+          <h1>Resale Studio</h1>
+          <p>Studio-Grade Resale Product Photography</p>
+        </div>
+      </div>
+      <div class="lang-switch">
+        <button class="lang-btn active" onclick="setLang('en', this)">English</button>
+        <button class="lang-btn" onclick="setLang('zh', this)">繁體中文</button>
+        <button class="lang-btn" onclick="setLang('ja', this)">日本語</button>
+        <button class="lang-btn" onclick="setLang('ko', this)">한국어</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH -->
+    <div data-lang="en" class="active">
+      <div class="card" id="support-en">
+        <span class="badge">Technical Support</span>
+        <h2>How Can We Help?</h2>
+        <h3>Frequently Asked Questions</h3>
+        <ul>
+          <li><strong>How do I restore my Pro purchase?</strong> Open <em>Settings</em> inside Resale Studio and tap <em>Restore Purchases</em> using the same Apple ID.</li>
+          <li><strong>Why does subject extraction require a physical iPhone?</strong> Resale Studio uses the Apple Neural Engine for 100% offline subject segmentation, which requires a real iPhone running iOS 17 or later.</li>
+          <li><strong>How do I inspect fine details or switch photos?</strong> Pinch with two fingers or double-tap to zoom in up to 4x; swipe left or right at 1x zoom to switch between batch photos.</li>
+        </ul>
+        <div class="contact-box">
+          Need direct assistance or have feature feedback? Contact us at:<br />
+          <a href="mailto:startfrom2026@163.com">startfrom2026@163.com</a>
+        </div>
+      </div>
+
+      <div class="card" id="privacy">
+        <span class="badge">Privacy Policy</span>
+        <h2>100% On-Device Privacy</h2>
+        <p><strong>Effective Date:</strong> December 1, 2026</p>
+        <h3>1. Zero Photo Upload & Offline AI Processing</h3>
+        <p>Resale Studio processes all images locally on your iPhone using Apple Vision and CoreImage frameworks. Your photos, camera captures, and room backgrounds are never uploaded to any external server.</p>
+        <h3>2. Data Collection</h3>
+        <p>We do not collect, store, sell, or share any personal data, analytics, usage tracking, or advertising identifiers.</p>
+        <h3>3. Permissions</h3>
+        <ul>
+          <li><strong>Photo Library:</strong> Used solely to import selected product photos and save your edited studio images back to your device.</li>
+          <li><strong>Camera:</strong> Used solely when you choose to take a new product photo inside the app.</li>
+        </ul>
+        <h3>4. In-App Purchases</h3>
+        <p>All Pro upgrade transactions are processed securely by Apple via StoreKit. We never receive or store your payment information.</p>
+      </div>
+    </div>
+
+    <!-- TRADITIONAL CHINESE -->
+    <div data-lang="zh">
+      <div class="card">
+        <span class="badge">技術支援</span>
+        <h2>常見問題與協助</h2>
+        <ul>
+          <li><strong>如何恢復已購買的 Pro 完整版？</strong> 請開啟 App 內的「設定」頁面，使用原購買時的 Apple ID 點擊「恢復購買」即可。</li>
+          <li><strong>為何無法在模擬器上執行去背？</strong> Resale Studio 採用 Apple Neural Engine 進行全離線 AI 運算，需於 iOS 17 或更新版本的實體 iPhone 上運行。</li>
+          <li><strong>如何放大檢視商品細節？</strong> 在預覽畫面上雙指縮放或連點兩下即可放大檢視邊緣細節；未放大狀態下左右滑動可快速切換批次照片。</li>
+        </ul>
+        <div class="contact-box">
+          如有任何使用問題或建議，歡迎來信聯絡：<br />
+          <a href="mailto:startfrom2026@163.com">startfrom2026@163.com</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="badge">隱私權政策</span>
+        <h2>100% 本機離線隱私保護</h2>
+        <p><strong>生效日期：</strong> 2026 年 12 月 1 日</p>
+        <h3>1. 照片絕不上傳雲端</h3>
+        <p>Resale Studio 透過 Apple Vision 與 CoreImage 技術在您的 iPhone 本機完成所有 AI 去背與影像渲染，您的商品照與居家背景絕不會傳送至任何外部伺服器。</p>
+        <h3>2. 不蒐集個人資料</h3>
+        <p>本應用程式不蒐集、不儲存、亦不向任何第三方分享您的個人資訊、使用追蹤數據或廣告識別碼。</p>
+        <h3>3. 系統權限說明</h3>
+        <ul>
+          <li><strong>照片圖庫權限：</strong> 僅用於讀取您選取的商品照片，並將處理後的棚拍成品儲存回您的相簿。</li>
+          <li><strong>相機權限：</strong> 僅在您主動使用 App 內建相機拍攝商品時啟用。</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- JAPANESE -->
+    <div data-lang="ja">
+      <div class="card">
+        <span class="badge">テクニカルサポート</span>
+        <h2>よくあるご質問・お問い合わせ</h2>
+        <ul>
+          <li><strong>Pro ライセンスを復元するには？</strong> アプリ内の「設定」タブを開き、購入時と同じ Apple ID で「購入を復元」をタップしてください。</li>
+          <li><strong>画像の拡大や切り替え方法は？</strong> プレビュー画面をピンチ操作またはダブルタップで最大4倍まで拡大できます。1倍表示時に左右へスワイプすると写真を切り替えられます。</li>
+        </ul>
+        <div class="contact-box">
+          不具合のご報告やご要望は下記までお問い合わせください：<br />
+          <a href="mailto:startfrom2026@163.com">startfrom2026@163.com</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="badge">プライバシーポリシー</span>
+        <h2>100% 端末内処理によるプライバシー保護</h2>
+        <p><strong>施行日：</strong> 2026年12月1日</p>
+        <h3>1. 写真データの外部送信なし</h3>
+        <p>Resale Studio は Apple Vision および CoreImage を使用し、すべての AI 背景切り抜きと画像処理を iPhone 端末内で完結させます。写真やお部屋の背景が外部サーバーへ送信されることは一切ありません。</p>
+        <h3>2. 個人情報の非収集</h3>
+        <p>当アプリは、個人データ、行動トラッキング情報、広告識別子の収集・保存・第三者提供を一切行いません。</p>
+        <h3>3. アクセス権限について</h3>
+        <ul>
+          <li><strong>写真ライブラリ：</strong> 編集する商品写真の読み込みと、完成画像の保存のみに使用します。</li>
+          <li><strong>カメラ：</strong> アプリ内から直接商品を撮影する場合のみ使用します。</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- KOREAN -->
+    <div data-lang="ko">
+      <div class="card">
+        <span class="badge">기술 지원</span>
+        <h2>자주 묻는 질문 및 고객 지원</h2>
+        <ul>
+          <li><strong>Pro 구매 내역을 어떻게 복원하나요?</strong> 앱 내 '설정' 탭에서 구매 시 사용한 Apple ID로 '구매 복원'을 눌러주세요.</li>
+          <li><strong>사진 확대 및 전환은 어떻게 하나요?</strong> 미리보기 화면을 두 손가락으로 확대하거나 두 번 탭하면 최대 4배까지 확대되며, 기본 배율에서 좌우로 스와이프해 사진을 전환할 수 있습니다.</li>
+        </ul>
+        <div class="contact-box">
+          문의 사항이나 피드백이 있으시면 아래 이메일로 연락해 주세요:<br />
+          <a href="mailto:startfrom2026@163.com">startfrom2026@163.com</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="badge">개인정보 처리방침</span>
+        <h2>100% 온디바이스 개인정보 보호</h2>
+        <p><strong>시행일:</strong> 2026년 12월 1일</p>
+        <h3>1. 사진 외부 전송 없음</h3>
+        <p>Resale Studio는 Apple Vision 및 CoreImage 프레임워크를 사용하여 모든 AI 피사체 추출 및 이미지 렌더링을 iPhone 기기 내부에서만 처리합니다. 사용자의 사진과 실내 배경은 외부 서버로 전송되지 않습니다.</p>
+        <h3>2. 개인정보 미수집</h3>
+        <p>당사는 어떠한 개인정보, 사용 추적 데이터 또는 광고 식별자도 수집, 저장, 공유하지 않습니다.</p>
+        <h3>3. 기기 권한 안내</h3>
+        <ul>
+          <li><strong>사진 보관함:</strong> 편집할 상품 사진을 불러오고 완성된 이미지를 저장하는 용도로만 사용됩니다.</li>
+          <li><strong>카메라:</strong> 앱 내에서 직접 상품을 촬영할 때만 사용됩니다.</li>
+        </ul>
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2026 Resale Studio. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang, btn) {
+      document.querySelectorAll('[data-lang]').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+      document.querySelector(`[data-lang="${lang}"]`).classList.add('active');
+      if (btn) btn.classList.add('active');
+    }
+    const userLang = (navigator.language || '').toLowerCase();
+    if (userLang.startsWith('zh')) setLang('zh', document.querySelectorAll('.lang-btn')[1]);
+    else if (userLang.startsWith('ja')) setLang('ja', document.querySelectorAll('.lang-btn')[2]);
+    else if (userLang.startsWith('ko')) setLang('ko', document.querySelectorAll('.lang-btn')[3]);
+  </script>
+</body>
+</html>
